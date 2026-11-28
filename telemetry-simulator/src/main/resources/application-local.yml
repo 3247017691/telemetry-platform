@@ -1,0 +1,146 @@
+server:
+  port: 18084
+
+
+
+device-infos:
+
+  brokerUri: tcp://127.0.0.1:1883
+
+  report-interval: 5
+
+  pubTopic: "wms/iot/report"
+
+  devices:
+    - deviceName: 1Airconditioning.
+      deviceCode: d02
+      enable: true
+
+      password: REPLACE_AT_RUNTIME
+
+#      subTopic: "wms/iot/ctrl/t_h_sensor"
+      subTopic: "wms/iot/report"
+      samples-rule: back_and_forth
+
+#      samples: [
+#      { "temperature": 51.0, "humidity": 20 }
+#    ]
+      samples: [
+#      { "temperature01": 5.0, "humidity": 20 },
+#      { "temperature01": 6.0, "humidity": 20 },
+#      { "temperature01": 7.0, "humidity": 20 },
+#      { "temperature01": 10.0, "humidity": 30 },
+#      { "temperature01": 11.0, "humidity": 30 },
+#      { "temperature01": 12.0, "humidity": 30 },
+#      { "temperature01": 16.0, "humidity": 50 },
+#      { "temperature01": 17.0, "humidity": 50 },
+#      { "temperature01": 18.0, "humidity": 50 },
+      { "temperature01": 22.3, "humidity": 10 },
+      { "temperature01": 23.3, "humidity": 10 },
+      { "temperature01": 25.3, "humidity": 10 }
+    ]
+
+#      deviceCode: air_gree_01
+#      enable: false
+#      password: REPLACE_AT_RUNTIME
+#      subTopic: "wms/iot/ctrl/air_gree"
+#      samples: [
+#        { "battery": 85.5 },
+#        { "battery": 85.5 },
+#        { "battery": 85.5 },
+#        { "battery": 82.3 },
+#        { "battery": 82.3 },
+#        { "battery": 82.3 }
+#      ]
+
+#      deviceCode: ACD-CM2000-001
+#      enable: false
+#      password: REPLACE_AT_RUNTIME
+#      subTopic: "wms/iot/ctrl/air_gree"
+#      report-interval: 5
+#      samples-rule: loop
+#      samples: [
+#        { "CURR_TEMP": 80 },
+#        { "CURR_TEMP": 90 },
+#        { "CURR_TEMP": 70 },
+#        { "CURR_TEMP": 100 },
+#        { "CURR_TEMP": 100 },
+#        { "CURR_TEMP": 100 },
+#        { "CURR_TEMP": 50 },
+#        { "CURR_TEMP": 50 },
+#        { "CURR_TEMP": 50 }
+#      ]
+
+#      deviceCode: jiticeshi001
+#      enable: false
+
+#      password: REPLACE_AT_RUNTIME
+
+#      subTopic: "wms/iot/ctrl/ceshiicon001"
+#      samples-rule: back_and_forth
+
+#      samples: [
+#        {"yusheberiguanliguanlian": 30},
+#        {"yusheberiguanliguanlian": 30},
+#        {"yusheberiguanliguanlian": 30},
+#        {"yusheberiguanliguanlian": 30},
+#        {"yusheberiguanliguanlian": 30},
+#        {"yusheberiguanliguanlian": 30}
+#      ]
+
+#      deviceCode: 0604test
+#      report-interval: 3
+#      enable: true
+
+#      password: REPLACE_AT_RUNTIME
+
+#      subTopic: "wms/iot/ctrl/1234"
+
+#      samples: [
+#        { "060444": 10 },
+#        { "060444": 20 },
+#        { "060444": 30 },
+
+#      ]
+
+#      deviceCode: shebei2
+#      report-interval: 3
+#      enable: false
+#      subTopic: "wms/iot/ctrl/air_gree"
+#      samples: [
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#      ]
+
+influx:
+  url: http://127.0.0.1:8086/
+  token: REPLACE_AT_RUNTIME
+  bucket: influxdb_test_01
+  org: mrt
+  username: root
+  password: REPLACE_AT_RUNTIME
+
+spring:
+  data:
+    redis:
+      host: 172.17.2.122
+      port: 6379
